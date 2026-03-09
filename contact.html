@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Rooney Irving & Associates — Request an elevator assessment, speak with a consultant, or get in touch with one of our four offices across Canada.">
+  <title>Contact | Rooney Irving & Associates — Elevator Consulting</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    .contact-hero-extras {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--s-4);
+      margin-top: var(--s-8);
+    }
+    .contact-hero-extra {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: var(--r-lg);
+      padding: var(--s-4) var(--s-5);
+    }
+    .contact-hero-extra h5 {
+      color: white;
+      font-size: 0.875rem;
+      margin-bottom: var(--s-1);
+    }
+    .contact-hero-extra p {
+      color: rgba(255,255,255,0.45);
+      font-size: 0.8rem;
+      margin: 0;
+    }
+
+    .office-cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--s-5);
+    }
+
+    .office-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: var(--r-xl);
+      padding: var(--s-7);
+      transition: box-shadow var(--t-base);
+    }
+
+    .office-card:hover {
+      box-shadow: var(--shadow-lg);
+    }
+
+    .office-card-badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.2rem 0.5rem;
+      border-radius: var(--r-full);
+      background: var(--blue-subtle);
+      color: var(--blue);
+      margin-bottom: var(--s-3);
+    }
+
+    .office-card-badge.head {
+      background: #FEF9C3;
+      color: #92400E;
+    }
+
+    .office-card h3 {
+      font-size: 1.375rem;
+      margin-bottom: var(--s-1);
+    }
+
+    .office-card-province {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: var(--s-5);
+    }
+
+    .office-contact-items {
+      display: flex;
+      flex-direction: column;
+      gap: var(--s-3);
+    }
+
+    .office-contact-item {
+      display: flex;
+      align-items: center;
+      gap: var(--s-3);
+    }
+
+    .office-contact-item svg {
+      width: 16px;
+      height: 16px;
+      color: var(--blue-light);
+      flex-shrink: 0;
+    }
+
+    .office-contact-item a,
+    .office-contact-item span {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      transition: color var(--t-fast);
+    }
+
+    .office-contact-item a:hover {
+      color: var(--blue-light);
+    }
+
+    /* Why contact section */
+    .why-contact-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--s-5);
+    }
+
+    .why-item {
+      padding: var(--s-6);
+      background: var(--surface);
+      border-radius: var(--r-xl);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .why-item-icon {
+      width: 52px;
+      height: 52px;
+      background: var(--navy);
+      border-radius: var(--r-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto var(--s-4);
+      color: #60A5FA;
+    }
+
+    .why-item-icon svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .why-item h4 {
+      margin-bottom: var(--s-2);
+      font-size: 1rem;
+    }
+
+    .why-item p {
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 768px) {
+      .contact-hero-extras { grid-template-columns: 1fr; }
+      .office-cards { grid-template-columns: 1fr; }
+      .why-contact-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="site-logo" aria-label="Rooney Irving & Associates — Home">
+        <div class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="3" width="7" height="18" rx="1"/>
+            <rect x="14" y="3" width="7" height="9" rx="1"/>
+            <path d="M14 16h7M17.5 16v5"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Rooney Irving & Associates</span>
+          <span class="logo-tagline">Elevator Consulting · Since 1987</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="case-studies.html" class="nav-link">Case Studies</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <a href="contact.html" class="btn btn-primary nav-cta">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.83 19.79 19.79 0 01.01 1.18 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        Request Assessment
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="case-studies.html">Case Studies</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="btn btn-primary">Request an Assessment</a>
+  </nav>
+
+  <main>
+
+    <section class="page-hero" style="padding-bottom: var(--s-20);">
+      <div class="container page-hero-inner">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span class="sep" aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <h1>Contact Our Consultants</h1>
+        <p>Our team is ready to discuss your building's elevator consulting needs — from routine assessments to complex technical investigations.</p>
+
+        <div class="contact-hero-extras">
+          <div class="contact-hero-extra">
+            <h5>Quick Response</h5>
+            <p>We respond to all inquiries within one business day.</p>
+          </div>
+          <div class="contact-hero-extra">
+            <h5>National Coverage</h5>
+            <p>Four offices serving clients across all provinces.</p>
+          </div>
+          <div class="contact-hero-extra">
+            <h5>No Obligation</h5>
+            <p>Initial consultations are confidential and without obligation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form + Info -->
+    <section class="section section-surface" style="padding-top: var(--s-16);">
+      <div class="container">
+        <div class="contact-grid">
+
+          <div>
+            <span class="section-label">Get in Touch</span>
+            <h2 style="margin-bottom: var(--s-3);">Tell Us About Your Project</h2>
+            <p style="margin-bottom: var(--s-8);">Whether you have an urgent elevator issue or are planning ahead, our consultants will help you identify the right next step.</p>
+
+            <div class="why-contact-grid" style="margin-bottom: var(--s-8);">
+              <div class="why-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                </div>
+                <h4>Assessment</h4>
+                <p>Understand the true condition of your elevating devices and maintenance contractor performance.</p>
+              </div>
+              <div class="why-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </div>
+                <h4>Modernization</h4>
+                <p>Plan and oversee an elevator modernization with independent technical and cost expertise.</p>
+              </div>
+              <div class="why-item">
+                <div class="why-item-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+                </div>
+                <h4>Dispute / Legal</h4>
+                <p>Technical investigation and expert witness support for liability cases and code compliance disputes.</p>
+              </div>
+            </div>
+
+            <div style="background: var(--navy); border-radius: var(--r-xl); padding: var(--s-6); display: flex; align-items: center; gap: var(--s-4);">
+              <div style="width: 44px; height: 44px; background: rgba(37,99,235,0.2); border-radius: var(--r-md); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#60A5FA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </div>
+              <div>
+                <p style="color: rgba(255,255,255,0.7); font-size: 0.875rem; margin: 0;"><strong style="color: white;">Fully independent.</strong> RIA has no ties to any elevator manufacturer or maintenance contractor. Your inquiry is treated with complete confidentiality.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form">
+            <h3 style="margin-bottom: var(--s-6); font-size: 1.25rem;">Request an Assessment or Consultation</h3>
+
+            <form action="#" method="POST" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name <span style="color: #EF4444;">*</span></label>
+                  <input type="text" id="first-name" name="first_name" required placeholder="Your first name">
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name <span style="color: #EF4444;">*</span></label>
+                  <input type="text" id="last-name" name="last_name" required placeholder="Your last name">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address <span style="color: #EF4444;">*</span></label>
+                <input type="email" id="email" name="email" required placeholder="you@company.com">
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" name="phone" placeholder="(613) 555-0100">
+                </div>
+                <div class="form-group">
+                  <label for="company">Company / Organization</label>
+                  <input type="text" id="company" name="company" placeholder="Your organization">
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="client-type">I Am a… <span style="color: #EF4444;">*</span></label>
+                <select id="client-type" name="client_type" required>
+                  <option value="" disabled selected>Select your role</option>
+                  <option value="building-owner">Building Owner</option>
+                  <option value="property-manager">Property Manager</option>
+                  <option value="developer">Developer</option>
+                  <option value="architect">Architect</option>
+                  <option value="engineer">Engineer</option>
+                  <option value="condo-corp">Condominium Corporation</option>
+                  <option value="legal">Legal / Insurance Professional</option>
+                  <option value="government">Government / Public Institution</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="service">Service I'm Interested In</label>
+                <select id="service" name="service">
+                  <option value="" disabled selected>Select a service (optional)</option>
+                  <option value="condition-assessment">Condition Assessment / Inspection</option>
+                  <option value="modernization">Modernization Oversight</option>
+                  <option value="consulting">New Construction Consulting</option>
+                  <option value="maintenance-audit">Maintenance Audit</option>
+                  <option value="traffic-analysis">Traffic Analysis</option>
+                  <option value="project-management">Project Management</option>
+                  <option value="expert-witness">Expert Witness / Legal</option>
+                  <option value="code-compliance">Code Compliance / TSSA</option>
+                  <option value="unsure">Not Sure — Please Advise</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="province">Province / Location</label>
+                <select id="province" name="province">
+                  <option value="" disabled selected>Select province</option>
+                  <option value="ON">Ontario</option>
+                  <option value="BC">British Columbia</option>
+                  <option value="AB">Alberta</option>
+                  <option value="QC">Quebec</option>
+                  <option value="MB">Manitoba</option>
+                  <option value="SK">Saskatchewan</option>
+                  <option value="NS">Nova Scotia</option>
+                  <option value="NB">New Brunswick</option>
+                  <option value="NL">Newfoundland & Labrador</option>
+                  <option value="PEI">Prince Edward Island</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Tell Us About Your Situation <span style="color: #EF4444;">*</span></label>
+                <textarea id="message" name="message" required placeholder="Please describe your elevator issue, project, or question. Include building type, number of elevators, and any relevant background."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; justify-content: center;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Send Inquiry
+              </button>
+
+              <p style="font-size: 0.8rem; color: var(--text-muted); text-align: center; margin-top: var(--s-4);">We respond to all inquiries within one business day. Your information is kept strictly confidential.</p>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Office Locations -->
+    <section class="section" aria-labelledby="offices-title">
+      <div class="container">
+        <header class="section-header centered">
+          <span class="section-label">Our Offices</span>
+          <h2 id="offices-title">Find Us Across Canada</h2>
+          <p class="section-subtitle" style="margin: 0 auto;">Four offices enabling us to serve clients in every province with on-site expertise and local regulatory knowledge.</p>
+        </header>
+
+        <div class="office-cards">
+
+          <div class="office-card">
+            <span class="office-card-badge head">Head Office</span>
+            <h3>Ottawa</h3>
+            <p class="office-card-province">Ontario, Canada</p>
+            <div class="office-contact-items">
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Ottawa, Ontario, Canada</span>
+              </div>
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.83 19.79 19.79 0 01.01 1.18 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                <a href="tel:+16135550100">Contact us for number</a>
+              </div>
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:ottawa@rooneyirving.ca">ottawa@rooneyirving.ca</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-card">
+            <span class="office-card-badge">Ontario</span>
+            <h3>Toronto</h3>
+            <p class="office-card-province">Ontario, Canada</p>
+            <div class="office-contact-items">
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Burlington / Toronto, Ontario, Canada</span>
+              </div>
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:toronto@rooneyirving.ca">toronto@rooneyirving.ca</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-card">
+            <span class="office-card-badge">British Columbia</span>
+            <h3>Vancouver</h3>
+            <p class="office-card-province">British Columbia, Canada</p>
+            <div class="office-contact-items">
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Coquitlam / Metro Vancouver, BC, Canada</span>
+              </div>
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:vancouver@rooneyirving.ca">vancouver@rooneyirving.ca</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="office-card">
+            <span class="office-card-badge">Atlantic Canada</span>
+            <h3>Saint John</h3>
+            <p class="office-card-province">New Brunswick, Canada</p>
+            <div class="office-contact-items">
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Saint John, New Brunswick, Canada</span>
+              </div>
+              <div class="office-contact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <a href="mailto:saintjohn@rooneyirving.ca">saintjohn@rooneyirving.ca</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-surface" aria-labelledby="faq-title">
+      <div class="container container-md">
+        <header class="section-header centered">
+          <span class="section-label">Common Questions</span>
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+        </header>
+
+        <div style="display: flex; flex-direction: column; gap: var(--s-4);">
+
+          <details style="background: white; border: 1px solid var(--border); border-radius: var(--r-lg); padding: var(--s-5); cursor: pointer;">
+            <summary style="font-weight: 600; font-size: 1rem; color: var(--text-primary); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              What types of buildings do you serve?
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p style="margin-top: var(--s-4); font-size: 0.9rem; color: var(--text-muted);">RIA serves all building types including commercial office buildings, residential condominiums, government facilities, hospitals and healthcare facilities, airports and transit hubs, universities and institutions, hotels, and industrial properties. If it has an elevator, escalator, lift, or dumbwaiter, we can help.</p>
+          </details>
+
+          <details style="background: white; border: 1px solid var(--border); border-radius: var(--r-lg); padding: var(--s-5); cursor: pointer;">
+            <summary style="font-weight: 600; font-size: 1rem; color: var(--text-primary); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              How quickly can you conduct an assessment?
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p style="margin-top: var(--s-4); font-size: 0.9rem; color: var(--text-muted);">For urgent matters, we can typically mobilize within 1–3 business days. For routine condition assessments and maintenance audits, we schedule within 1–2 weeks depending on location and current workload. Contact us to discuss your timeline and we'll do our best to accommodate.</p>
+          </details>
+
+          <details style="background: white; border: 1px solid var(--border); border-radius: var(--r-lg); padding: var(--s-5); cursor: pointer;">
+            <summary style="font-weight: 600; font-size: 1rem; color: var(--text-primary); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              Are you truly independent from elevator manufacturers and contractors?
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p style="margin-top: var(--s-4); font-size: 0.9rem; color: var(--text-muted);">Yes, absolutely. RIA is 100% employee-owned and has no financial ties, ownership interests, or contractual obligations to any elevator manufacturer, equipment supplier, or maintenance contractor in Canada or internationally. This independence is fundamental to our value — it is what allows us to provide genuinely objective advice.</p>
+          </details>
+
+          <details style="background: white; border: 1px solid var(--border); border-radius: var(--r-lg); padding: var(--s-5); cursor: pointer;">
+            <summary style="font-weight: 600; font-size: 1rem; color: var(--text-primary); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              Can you provide services in provinces outside Ontario?
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p style="margin-top: var(--s-4); font-size: 0.9rem; color: var(--text-muted);">Yes. RIA is registered as a professional engineering firm in multiple Canadian provinces and can provide services nationally. Our offices in Ottawa, Toronto, Vancouver, and Saint John give us geographic coverage across the country. Contact us with your location and we'll connect you with the right consultant.</p>
+          </details>
+
+          <details style="background: white; border: 1px solid var(--border); border-radius: var(--r-lg); padding: var(--s-5); cursor: pointer;">
+            <summary style="font-weight: 600; font-size: 1rem; color: var(--text-primary); list-style: none; display: flex; justify-content: space-between; align-items: center;">
+              Do your reports include a Professional Engineer seal?
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </summary>
+            <p style="margin-top: var(--s-4); font-size: 0.9rem; color: var(--text-muted);">Yes. All RIA reports and technical opinions are reviewed and co-signed by a Professional Engineer (P.Eng.) registered as an Elevating Device Mechanic. This ensures our findings carry the professional authority needed for regulatory submissions, legal proceedings, insurance claims, and building owner decision-making.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" aria-label="Site footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-logo-col">
+          <a href="index.html" class="site-logo">
+            <div class="logo-mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="18" rx="1"/><rect x="14" y="3" width="7" height="9" rx="1"/><path d="M14 16h7M17.5 16v5"/></svg>
+            </div>
+            <div class="logo-text">
+              <span class="logo-name">Rooney Irving & Associates</span>
+              <span class="logo-tagline">Elevator Consulting · Since 1987</span>
+            </div>
+          </a>
+          <p class="footer-desc">Canada's leading independent elevator and vertical transportation consulting firm. Serving building owners and developers nationwide for over 35 years.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <nav class="footer-links">
+            <a href="services.html#consulting">Elevator Consulting</a>
+            <a href="services.html#inspections">Condition Assessments</a>
+            <a href="services.html#modernization">Modernization Oversight</a>
+            <a href="services.html#traffic">Traffic Analysis</a>
+            <a href="services.html#expert">Expert Witness</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <nav class="footer-links">
+            <a href="about.html">About the Firm</a>
+            <a href="case-studies.html">Case Studies</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+        <div class="footer-col">
+          <h5>Our Offices</h5>
+          <div class="footer-offices">
+            <div class="footer-office"><h6>Ottawa (Head Office)</h6><p>Ontario, Canada</p></div>
+            <div class="footer-office"><h6>Toronto</h6><p>Ontario, Canada</p></div>
+            <div class="footer-office"><h6>Vancouver</h6><p>British Columbia, Canada</p></div>
+            <div class="footer-office"><h6>Saint John</h6><p>New Brunswick, Canada</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2025 Rooney, Irving & Associates Limited. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
